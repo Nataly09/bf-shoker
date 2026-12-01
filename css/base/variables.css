@@ -1,0 +1,83 @@
+/* ==========================================================================
+   Design tokens
+   Брейкпоінти (mobile-first, min-width):
+     400px  — стандартні телефони
+     480px  — великі телефони
+     640px  — малі планшети, телефони горизонтально
+     768px  — планшети
+     1024px — ноутбуки (десктопне меню)
+     1280px — десктоп
+   ========================================================================== */
+
+:root {
+    /* Backgrounds */
+    --color-bg: #0f172a;
+    --color-bg-deep: #020617;
+    --color-bg-raised: #131c31;
+    --color-surface: #1e293b;
+    --color-surface-hover: #273449;
+
+    /* Lines */
+    --color-line: rgb(148 163 184 / 0.14);
+    --color-line-strong: #334155;
+
+    /* Text */
+    --color-heading: #ffffff;
+    --color-text: #e2e8f0;
+    --color-text-soft: #cbd5e1;
+    --color-muted: #94a3b8;
+    --color-faint: #64748b;
+
+    /* Accent */
+    --color-accent: #f59e0b;
+    --color-accent-light: #fbbf24;
+    --color-accent-soft: rgb(245 158 11 / 0.12);
+    --color-on-accent: #0f172a;
+
+    /* States */
+    --color-success: #4ade80;
+    --color-error: #f87171;
+
+    /* Fonts */
+    --font-display: "Unbounded", "Manrope", ui-sans-serif, system-ui, sans-serif;
+    --font-body: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+
+    /* Type scale */
+    --fs-xs: 0.8125rem;
+    --fs-sm: 0.9375rem;
+    --fs-base: 1.0625rem;
+    --fs-lead: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+    --fs-h3: clamp(1.125rem, 1rem + 0.5vw, 1.5rem);
+    --fs-h2: clamp(1.625rem, 1.2rem + 1.9vw, 2.625rem);
+    --fs-h1: clamp(1.875rem, 1rem + 4.2vw, 4.25rem);
+
+    /* Radius */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --radius-xl: 28px;
+    --radius-full: 9999px;
+
+    /* Layout */
+    --container-max: 1280px;
+    --container-padding: 16px;
+    --header-height: 68px;
+    --section-padding: clamp(64px, 9vw, 112px);
+
+    /* Motion */
+    --transition-fast: 160ms ease;
+}
+
+@media (min-width: 640px) {
+    :root {
+        --container-padding: 24px;
+    }
+}
+
+@media (min-width: 1024px) {
+    :root {
+        --container-padding: 40px;
+        --header-height: 80px;
+    }
+}

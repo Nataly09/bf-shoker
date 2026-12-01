@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Благодійний фонд «ШОКЕР», створений ветераном війни. Реабілітація, засоби реабілітації, безбар'єрність, психологічна та юридична підтримка поранених військових і цивільних.">
+    <meta name="theme-color" content="#0f172a">
+    <title>БФ «ШОКЕР» — допомога пораненим ветеранам і військовим</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon/favicon.ico" sizes="48x48">
+    <link rel="icon" href="favicon/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="favicon/apple-touch-icon.png">
+    <link rel="manifest" href="favicon/site.webmanifest">
+
+    <!-- Шрифти -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap">
+
+    <!-- Іконки -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Base -->
+    <link rel="stylesheet" href="css/base/variables.css">
+    <link rel="stylesheet" href="css/base/reset.css">
+    <link rel="stylesheet" href="css/base/base.css">
+
+    <!-- Blocks -->
+    <link rel="stylesheet" href="css/blocks/container.css">
+    <link rel="stylesheet" href="css/blocks/button.css">
+    <link rel="stylesheet" href="css/blocks/logo.css">
+    <link rel="stylesheet" href="css/blocks/header.css">
+    <link rel="stylesheet" href="css/blocks/nav.css">
+    <link rel="stylesheet" href="css/blocks/burger.css">
+    <link rel="stylesheet" href="css/blocks/mobile-menu.css">
+    <link rel="stylesheet" href="css/blocks/hero.css">
+    <link rel="stylesheet" href="css/blocks/pulse.css">
+    <link rel="stylesheet" href="css/blocks/path-card.css">
+    <link rel="stylesheet" href="css/blocks/facts.css">
+    <link rel="stylesheet" href="css/blocks/section.css">
+    <link rel="stylesheet" href="css/blocks/section-head.css">
+    <link rel="stylesheet" href="css/blocks/directions.css">
+    <link rel="stylesheet" href="css/blocks/direction.css">
+    <link rel="stylesheet" href="css/blocks/story.css">
+    <link rel="stylesheet" href="css/blocks/founder.css">
+    <link rel="stylesheet" href="css/blocks/timeline.css">
+    <link rel="stylesheet" href="css/blocks/help.css">
+    <link rel="stylesheet" href="css/blocks/steps.css">
+    <link rel="stylesheet" href="css/blocks/help-form.css">
+    <link rel="stylesheet" href="css/blocks/agencies.css">
+    <link rel="stylesheet" href="css/blocks/donate.css">
+    <link rel="stylesheet" href="css/blocks/amount.css">
+    <link rel="stylesheet" href="css/blocks/requisites.css">
+    <link rel="stylesheet" href="css/blocks/reports.css">
+    <link rel="stylesheet" href="css/blocks/faq.css">
+    <link rel="stylesheet" href="css/blocks/footer.css">
+    <link rel="stylesheet" href="css/blocks/mobile-bar.css">
+</head>
+<body class="page">
+    <a href="#main" class="page__skip">Перейти до змісту</a>
+
+    <!-- HEADER -->
+    <header class="header" data-header>
+        <div class="header__inner container">
+            <a href="#top" class="header__logo logo" aria-label="БФ «ШОКЕР» — на початок сторінки">
+                <span class="logo__mark" aria-hidden="true">⚡</span>
+                <span class="logo__text">
+                    <span class="logo__name">ШОКЕР</span>
+                    <span class="logo__caption">благодійний фонд</span>
+                </span>
+            </a>
+
+            <nav class="header__nav nav" aria-label="Основна навігація">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#directions" class="nav__link">Допомога</a></li>
+                    <li class="nav__item"><a href="#story" class="nav__link">Про фонд</a></li>
+                    <li class="nav__item"><a href="#help" class="nav__link">Як звернутися</a></li>
+                    <li class="nav__item"><a href="#reports" class="nav__link">Звітність</a></li>
+                    <li class="nav__item"><a href="#contacts" class="nav__link">Контакти</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__actions">
+                <a href="tel:+380954945091" class="header__phone" aria-label="Подзвонити: +380 95 494 50 91">
+                    <i class="header__phone-icon fa-solid fa-phone" aria-hidden="true"></i>
+                    <span class="header__phone-number">+380 95 494 50 91</span>
+                </a>
+                <a href="#donate" class="header__donate button button--primary">Підтримати</a>
+                <button type="button" class="header__burger burger" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mobile-menu">
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="header__mobile-menu mobile-menu">
+            <ul class="mobile-menu__list">
+                <li class="mobile-menu__item"><a href="#directions" class="mobile-menu__link">Допомога</a></li>
+                <li class="mobile-menu__item"><a href="#story" class="mobile-menu__link">Про фонд</a></li>
+                <li class="mobile-menu__item"><a href="#help" class="mobile-menu__link">Як звернутися</a></li>
+                <li class="mobile-menu__item"><a href="#reports" class="mobile-menu__link">Звітність</a></li>
+                <li class="mobile-menu__item"><a href="#faq" class="mobile-menu__link">Часті питання</a></li>
+                <li class="mobile-menu__item"><a href="#contacts" class="mobile-menu__link">Контакти</a></li>
+            </ul>
+            <div class="mobile-menu__actions">
+                <a href="#help" class="button button--secondary button--block">Отримати допомогу</a>
+                <a href="#donate" class="button button--primary button--block">Підтримати фонд</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main" class="page__main">
+
+        <!-- HERO -->
+        <section id="top" class="hero" data-hero>
+            <div class="hero__inner container">
+                <p class="hero__lead">Благодійний фонд, створений ветераном війни</p>
+                <h1 class="hero__title">Від власних поранень — до системної підтримки побратимів</h1>
+                <p class="hero__text">
+                    Ми забезпечуємо комплексну підтримку військовослужбовців та цивільних із пораненнями будь-якої складності, долаємо бар'єри та захищаємо права тих, хто захищав Україну.
+                </p>
+            </div>
+
+            <div class="hero__pulse pulse" aria-hidden="true">
+                <svg class="pulse__svg" viewBox="0 0 240 120" focusable="false">
+                    <path class="pulse__line" pathLength="1" d="M0 60 L20 52 L34 60 H72 L88 12 L110 106 L130 34 L144 60 H180 L192 54 L204 60 H240" />
+                </svg>
+            </div>
+
+            <div class="hero__paths container">
+                <div class="hero__grid">
+                    <a href="#help" class="path-card path-card--help">
+                        <span class="path-card__icon" aria-hidden="true"><i class="fa-solid fa-hand-holding-medical"></i></span>
+                        <span class="path-card__body">
+                            <span class="path-card__title">Мені потрібна допомога</span>
+                            <span class="path-card__text">Засоби реабілітації, адаптація житла, психологічна та юридична підтримка. Залиште заявку — ми зв’яжемося з вами.</span>
+                        </span>
+                        <span class="path-card__arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                    <a href="#donate" class="path-card path-card--donate">
+                        <span class="path-card__icon" aria-hidden="true"><i class="fa-solid fa-heart"></i></span>
+                        <span class="path-card__body">
+                            <span class="path-card__title">Хочу підтримати фонд</span>
+                            <span class="path-card__text">Кожна гривня допомагає закуповувати засоби реабілітації, встановлювати пандуси та забезпечувати ЗСУ.</span>
+                        </span>
+                        <span class="path-card__arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </div>
+
+                <ul class="hero__facts facts">
+                    <li class="facts__item">
+                        <i class="facts__icon fa-solid fa-file-shield" aria-hidden="true"></i>
+                        <span>ЄДРПОУ 44882512 / 45447968</span>
+                    </li>
+                    <li class="facts__item">
+                        <i class="facts__icon fa-solid fa-location-dot" aria-hidden="true"></i>
+                        <span>Київ, Деснянський район</span>
+                    </li>
+                    <li class="facts__item">
+                        <i class="facts__icon fa-solid fa-phone" aria-hidden="true"></i>
+                        <a href="tel:+380954945091" class="facts__link">+380 95 494 50 91</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- DIRECTIONS -->
+        <section id="directions" class="section section--raised">
+            <div class="container">
+                <header class="section__head section-head">
+                    <h2 class="section-head__title">Чим ми допомагаємо</h2>
+                    <p class="section-head__text">Ми опікуємося всіма спектрами допомоги ветеранам, цивільним та Силам Оборони України.</p>
+                </header>
+
+                <ul class="directions">
+                    <li class="direction">
+                        <div class="direction__head">
+                            <span class="direction__icon" aria-hidden="true"><i class="fa-solid fa-wheelchair"></i></span>
+                            <h3 class="direction__title">Медична реабілітація та ТЗР</h3>
+                        </div>
+                        <ul class="direction__list">
+                            <li class="direction__item">Активні та електрокрісла колісні</li>
+                            <li class="direction__item">Допомога при ампутаціях та протезуванні</li>
+                            <li class="direction__item">Підтримка при ЧМТ, контузіях та спинальних травмах</li>
+                            <li class="direction__item">Протипролежневі системи та доглядові засоби</li>
+                        </ul>
+                        <a href="#help" class="direction__link" data-direction="Медична реабілітація та ТЗР">Звернутися щодо цього</a>
+                    </li>
+
+                    <li class="direction">
+                        <div class="direction__head">
+                            <span class="direction__icon" aria-hidden="true"><i class="fa-solid fa-building-circle-check"></i></span>
+                            <h3 class="direction__title">Безбар'єрність та адаптація</h3>
+                        </div>
+                        <ul class="direction__list">
+                            <li class="direction__item">Облаштування пандусів та підйомників у будинках</li>
+                            <li class="direction__item">Адаптація житла під потреби поранених</li>
+                            <li class="direction__item">Аудит доступності міських закладів</li>
+                            <li class="direction__item">Розвиток інклюзивної інфраструктури в Києві</li>
+                        </ul>
+                        <a href="#help" class="direction__link" data-direction="Безбар'єрність та адаптація">Звернутися щодо цього</a>
+                    </li>
+
+                    <li class="direction">
+                        <div class="direction__head">
+                            <span class="direction__icon" aria-hidden="true"><i class="fa-solid fa-brain"></i></span>
+                            <h3 class="direction__title">Психосоціальна адаптація</h3>
+                        </div>
+                        <ul class="direction__list">
+                            <li class="direction__item">Робота з ПТСР та психологічна підтримка</li>
+                            <li class="direction__item">Групи допомоги «рівний-рівному»</li>
+                            <li class="direction__item">Адаптивний спорт та виїзди на природу</li>
+                            <li class="direction__item">Підтримка родин та дітей захисників</li>
+                        </ul>
+                        <a href="#help" class="direction__link" data-direction="Психосоціальна адаптація">Звернутися щодо цього</a>
+                    </li>
+
+                    <li class="direction">
+                        <div class="direction__head">
+                            <span class="direction__icon" aria-hidden="true"><i class="fa-solid fa-scale-balanced"></i></span>
+                            <h3 class="direction__title">Юридична допомога та ВЛК</h3>
+                        </div>
+                        <ul class="direction__list">
+                            <li class="direction__item">Консультації щодо проходження ВЛК та МСЕК</li>
+                            <li class="direction__item">Оформлення статусів УБД та інвалідності</li>
+                            <li class="direction__item">Супровід в отриманні державних пільг</li>
+                            <li class="direction__item">Адвокація прав ветеранів у держустановах</li>
+                        </ul>
+                        <a href="#help" class="direction__link" data-direction="Юридична допомога та ВЛК">Звернутися щодо цього</a>
+                    </li>
+
+                    <li class="direction">
+                        <div class="direction__head">
+                            <span class="direction__icon" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></span>
+                            <h3 class="direction__title">Забезпечення підрозділів ЗСУ</h3>
+                        </div>
+                        <ul class="direction__list">
+                            <li class="direction__item">Передача обладнання, зв'язку та спецзасобів</li>
+                            <li class="direction__item">Джерела автономного живлення (генератори, РЕБ)</li>
+                            <li class="direction__item">Допомога військовим шпиталям медикаментами</li>
+                            <li class="direction__item">Адаптивний одяг для поранених у стаціонарах</li>
+                        </ul>
+                        <a href="#help" class="direction__link" data-direction="Забезпечення підрозділів ЗСУ">Звернутися щодо цього</a>
+                    </li>
+
+                    <li class="direction">
+                        <div class="direction__head">
+                            <span class="direction__icon" aria-hidden="true"><i class="fa-solid fa-hands-holding-child"></i></span>
+                            <h3 class="direction__title">Гуманітарна допомога ВПО</h3>
+                        </div>
+                        <ul class="direction__list">
+                            <li class="direction__item">Адресна допомога постраждалим від війни</li>
+                            <li class="direction__item">Гуманітарні вантажі у прифронтові регіони</li>
+                            <li class="direction__item">Підтримка малозабезпечених сімей ветеранів</li>
+                            <li class="direction__item">Соціальна опіка та дитячі ініціативи</li>
+                        </ul>
+                        <a href="#help" class="direction__link" data-direction="Гуманітарна допомога ВПО">Звернутися щодо цього</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- STORY -->
+        <section id="story" class="section story">
+            <div class="container">
+                <div class="story__grid">
+                    <figure class="story__founder founder">
+                        <div class="founder__photo" aria-hidden="true">АР</div>
+                        <blockquote class="founder__quote">
+                            «Я знаю ціну кожного кроку та кожного дня реабілітації, бо пройшов цей шлях особисто. Наш фонд створено не з теорії, а з власного бойового та життєвого досвіду.»
+                        </blockquote>
+                        <figcaption class="founder__caption">
+                            <span class="founder__name">Артем Рудень</span>
+                            <span class="founder__role">засновник фонду, ветеран</span>
+                        </figcaption>
+                    </figure>
+
+                    <div class="story__content">
+                        <h2 class="story__title">Мій шлях війни та боротьби</h2>
+                        <div class="story__text">
+                            <p>
+                                «Коли ти проходиш крізь важкі поранення, евакуацію, операційні блоки та місяці реабілітації, світ змінюється назавжди. Ти почім знаєш, як це — вчитися заново робити елементарні речі, долати біль і щодня виборювати власну мобільність.
+                            </p>
+                            <p>
+                                Мій шлях війни не закінчився на фронті — він просто перейшов у нову фазу. БФ «ШОКЕР» народився з мого власного досвіду. Ми допомагаємо бійцям із будь-якими пораненнями (від спинальних травм та ампутацій до контузій) пройти цей шлях впевнено та відчувати підтримку на кожному етапі.»
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <ol class="story__timeline timeline">
+                    <li class="timeline__step">
+                        <span class="timeline__marker" aria-hidden="true">1</span>
+                        <h3 class="timeline__title">Фронт та захист</h3>
+                        <p class="timeline__text">Прийняття рішення захищати Україну, виконання складних бойових завдань у гарячих точках. Бойове братерство та виконання обов’язку до останнього.</p>
+                    </li>
+                    <li class="timeline__step timeline__step--critical">
+                        <span class="timeline__marker" aria-hidden="true">2</span>
+                        <h3 class="timeline__title">Важкі поранення</h3>
+                        <p class="timeline__text">День, який змінив життя. Складні бойові травми, критична евакуація під обстрілами, боротьба військових лікарів у реанімаціях за моє життя.</p>
+                    </li>
+                    <li class="timeline__step">
+                        <span class="timeline__marker" aria-hidden="true">3</span>
+                        <h3 class="timeline__title">Реабілітація та бар'єри</h3>
+                        <p class="timeline__text">Десятки операцій, відновлення, вертикалізація та боротьба за мобільність. Зіткнення з непристосованим середовищем та бюрократичними перепонами.</p>
+                    </li>
+                    <li class="timeline__step timeline__step--current">
+                        <span class="timeline__marker" aria-hidden="true">4</span>
+                        <h3 class="timeline__title">Заснування БФ «ШОКЕР»</h3>
+                        <p class="timeline__text">Перетворення власного досвіду у системний інструмент підтримки. Фонд створений для того, щоб жоден поранений ветеран не залишався сам на сам.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- HELP -->
+        <section id="help" class="section section--raised help">
+            <div class="container">
+                <div class="help__grid">
+                    <div class="help__info">
+                        <header class="section-head">
+                            <h2 class="section-head__title">Як отримати допомогу</h2>
+                            <p class="section-head__text">Звернутися може ветеран, військовий, член родини або цивільний, який постраждав від війни.</p>
+                        </header>
+
+                        <ol class="help__steps steps">
+                            <li class="steps__item">
+                                <span class="steps__number" aria-hidden="true">1</span>
+                                <div class="steps__body">
+                                    <h3 class="steps__title">Залиште заявку</h3>
+                                    <p class="steps__text">Розкажіть, хто ви і яка допомога потрібна. Можна просто зателефонувати.</p>
+                                </div>
+                            </li>
+                            <li class="steps__item">
+                                <span class="steps__number" aria-hidden="true">2</span>
+                                <div class="steps__body">
+                                    <h3 class="steps__title">Ми зв’яжемося з вами</h3>
+                                    <p class="steps__text">Уточнимо деталі та потреби телефоном.</p>
+                                </div>
+                            </li>
+                            <li class="steps__item">
+                                <span class="steps__number" aria-hidden="true">3</span>
+                                <div class="steps__body">
+                                    <h3 class="steps__title">Разом знайдемо рішення</h3>
+                                    <p class="steps__text">Допоможемо самі або разом із соціальними службами та партнерами.</p>
+                                </div>
+                            </li>
+                        </ol>
+
+                        <a href="tel:+380954945091" class="help__call button button--secondary">
+                            <i class="button__icon fa-solid fa-phone" aria-hidden="true"></i>Зателефонувати: +380 95 494 50 91
+                        </a>
+                    </div>
+
+                    <div class="help__form help-form" id="help-form">
+                        <h3 class="help-form__title">Заявка на допомогу</h3>
+                        <form class="help-form__form" action="https://formsubmit.co/bfshoker@gmail.com" method="POST" novalidate data-help-form data-endpoint="https://formsubmit.co/ajax/bfshoker@gmail.com">
+                            <!-- Службові поля FormSubmit -->
+                            <input type="hidden" name="_subject" value="Нова заявка на допомогу — сайт БФ «ШОКЕР»">
+                            <input type="hidden" name="_template" value="table">
+                            <!-- Пастка для спам-ботів: людина це поле не бачить -->
+                            <input type="text" name="_honey" class="help-form__honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+                            <div class="help-form__field">
+                                <label class="help-form__label" for="help-name">Ім'я та прізвище</label>
+                                <input class="help-form__control" type="text" id="help-name" name="name" required autocomplete="name" placeholder="Іван Іваненко">
+                                <span class="help-form__error">Вкажіть ім'я та прізвище</span>
+                            </div>
+                            <div class="help-form__row">
+                                <div class="help-form__field">
+                                    <label class="help-form__label" for="help-phone">Телефон</label>
+                                    <input class="help-form__control" type="tel" id="help-phone" name="phone" required autocomplete="tel" inputmode="tel" placeholder="+380 __ ___ __ __">
+                                    <span class="help-form__error">Вкажіть номер телефону</span>
+                                </div>
+                                <div class="help-form__field">
+                                    <label class="help-form__label" for="help-status">Хто звертається</label>
+                                    <select class="help-form__control help-form__control--select" id="help-status" name="status">
+                                        <option>Ветеран / УБД</option>
+                                        <option>Військовослужбовець</option>
+                                        <option>Член родини</option>
+                                        <option>Цивільний</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="help-form__field">
+                                <label class="help-form__label" for="help-direction">Яка допомога потрібна</label>
+                                <select class="help-form__control help-form__control--select" id="help-direction" name="direction" data-direction-select>
+                                    <option value="">Оберіть напрям</option>
+                                    <option>Медична реабілітація та ТЗР</option>
+                                    <option>Безбар'єрність та адаптація</option>
+                                    <option>Психосоціальна адаптація</option>
+                                    <option>Юридична допомога та ВЛК</option>
+                                    <option>Забезпечення підрозділів ЗСУ</option>
+                                    <option>Гуманітарна допомога ВПО</option>
+                                    <option>Інше</option>
+                                </select>
+                            </div>
+                            <div class="help-form__field">
+                                <label class="help-form__label" for="help-message">Опишіть ситуацію</label>
+                                <textarea class="help-form__control help-form__control--textarea" id="help-message" name="message" rows="4" required placeholder="Наприклад: потрібне крісло колісне, пандус або консультація щодо ВЛК"></textarea>
+                                <span class="help-form__error">Коротко опишіть, яка допомога потрібна</span>
+                            </div>
+                            <button type="submit" class="help-form__submit button button--primary button--block">Надіслати заявку</button>
+                            <p class="help-form__status" role="status" aria-live="polite" hidden></p>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="help__agencies agencies">
+                    <div class="agencies__intro">
+                        <h3 class="agencies__title">Соціальні служби, з якими ми працюємо</h3>
+                        <p class="agencies__text">Ми працюємо у щільній зв'язці з державними та муніципальними соціальними структурами, зокрема в Деснянському районі м. Києва, задля прискорення надання допомоги ветеранам та вирішення питань безбар’єрності.</p>
+                    </div>
+                    <ul class="agencies__list">
+                        <li class="agencies__item">
+                            <h4 class="agencies__name">УСЗН Деснянського району м. Києва</h4>
+                            <p class="agencies__desc">Координація виплат, пільг та державних програм ТЗР.</p>
+                            <p class="agencies__address">просп. Червоної Калини, 29</p>
+                            <a href="tel:+380445451414" class="agencies__phone">(044) 545-14-14</a>
+                        </li>
+                        <li class="agencies__item">
+                            <h4 class="agencies__name">Територіальний центр соцобслуговування</h4>
+                            <p class="agencies__desc">Догляд за маломобільними ветеранами та надання адресної допомоги.</p>
+                            <p class="agencies__address">вул. Беретті, 18</p>
+                            <a href="tel:+380445152022" class="agencies__phone">(044) 515-20-22</a>
+                        </li>
+                        <li class="agencies__item">
+                            <h4 class="agencies__name">Центр соціальних служб для сім’ї та молоді</h4>
+                            <p class="agencies__desc">Соціально-психологічний супровід ветеранських родин.</p>
+                            <p class="agencies__address">вул. Сержа Лифаря, 14</p>
+                            <a href="tel:+380445308853" class="agencies__phone">(044) 530-88-53</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- DONATE -->
+        <section id="donate" class="section donate">
+            <div class="container">
+                <header class="section__head section-head">
+                    <h2 class="section-head__title">Підтримати фонд</h2>
+                    <p class="section-head__text">Кожна гривня допомагає закуповувати засоби реабілітації, встановлювати пандуси для ветеранів на візках та забезпечувати наші Збройні Сили.</p>
+                </header>
+
+                <div class="donate__grid">
+                    <!-- Quick donate -->
+                    <form class="donate__quick amount" action="#" data-amount data-jar-url="">
+                        <h3 class="amount__title">Швидкий донат</h3>
+                        <fieldset class="amount__fieldset">
+                            <legend class="amount__legend">Сума внеску, ₴</legend>
+                            <div class="amount__options">
+                                <label class="amount__option">
+                                    <input class="amount__radio" type="radio" name="amount" value="200">
+                                    <span class="amount__chip">200</span>
+                                </label>
+                                <label class="amount__option">
+                                    <input class="amount__radio" type="radio" name="amount" value="500" checked>
+                                    <span class="amount__chip">500</span>
+                                </label>
+                                <label class="amount__option">
+                                    <input class="amount__radio" type="radio" name="amount" value="1000">
+                                    <span class="amount__chip">1 000</span>
+                                </label>
+                                <label class="amount__option">
+                                    <input class="amount__radio" type="radio" name="amount" value="2000">
+                                    <span class="amount__chip">2 000</span>
+                                </label>
+                            </div>
+                            <label class="amount__custom">
+                                <span class="amount__custom-label">Своя сума</span>
+                                <input class="amount__input" type="number" name="custom" min="10" step="10" inputmode="numeric" placeholder="Інша сума">
+                                <span class="amount__currency" aria-hidden="true">₴</span>
+                            </label>
+                        </fieldset>
+                        <button type="submit" class="amount__submit button button--primary button--block button--lg">
+                            Задонатити <span data-amount-label>500</span> ₴
+                        </button>
+                        <p class="amount__note">Відкриється банка monobank — оплатити можна карткою будь-якого банку.</p>
+                    </form>
+
+                    <!-- Requisites -->
+                    <div class="donate__requisites requisites">
+                        <div class="requisites__head">
+                            <h3 class="requisites__title">Банківські реквізити</h3>
+                            <button type="button" class="requisites__copy-all button button--secondary" data-copy-all>
+                                <i class="button__icon fa-regular fa-copy" aria-hidden="true"></i>Скопіювати всі
+                            </button>
+                        </div>
+                        <dl class="requisites__list">
+                            <div class="requisites__row">
+                                <dt class="requisites__label">Отримувач</dt>
+                                <dd class="requisites__value" data-requisite>БО БФ ШОКЕР</dd>
+                                <button type="button" class="requisites__copy" data-copy="БО БФ ШОКЕР" aria-label="Скопіювати отримувача"><i class="fa-regular fa-copy" aria-hidden="true"></i></button>
+                            </div>
+                            <div class="requisites__row">
+                                <dt class="requisites__label">ЄДРПОУ</dt>
+                                <dd class="requisites__value" data-requisite>45447968 / 44882512</dd>
+                                <button type="button" class="requisites__copy" data-copy="45447968" aria-label="Скопіювати ЄДРПОУ"><i class="fa-regular fa-copy" aria-hidden="true"></i></button>
+                            </div>
+                            <div class="requisites__row">
+                                <dt class="requisites__label">IBAN (ПриватБанк)</dt>
+                                <dd class="requisites__value requisites__value--iban" data-requisite>UA633052990000026001046245047</dd>
+                                <button type="button" class="requisites__copy" data-copy="UA633052990000026001046245047" aria-label="Скопіювати IBAN"><i class="fa-regular fa-copy" aria-hidden="true"></i></button>
+                            </div>
+                            <div class="requisites__row">
+                                <dt class="requisites__label">Призначення платежу</dt>
+                                <dd class="requisites__value" data-requisite>Благодійна пожертва на реалізацію статутної діяльності БФ «ШОКЕР»</dd>
+                                <button type="button" class="requisites__copy" data-copy="Благодійна пожертва на реалізацію статутної діяльності БФ «ШОКЕР»" aria-label="Скопіювати призначення платежу"><i class="fa-regular fa-copy" aria-hidden="true"></i></button>
+                            </div>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- REPORTS -->
+        <section id="reports" class="section section--raised reports">
+            <div class="container">
+                <div class="reports__grid">
+                    <header class="section-head">
+                        <h2 class="section-head__title">Звітність</h2>
+                        <p class="section-head__text">Публікуємо звіти про отримані кошти та передану допомогу в наших соцмережах. Фонд офіційно зареєстрований — дані можна перевірити в державному реєстрі за кодом ЄДРПОУ.</p>
+                    </header>
+                    <ul class="reports__links">
+                        <li>
+                            <a href="https://www.facebook.com/share/g/1cob9TpbJ5/" target="_blank" rel="noopener noreferrer" class="reports__link">
+                                <i class="reports__icon fa-brands fa-facebook-f" aria-hidden="true"></i>
+                                <span class="reports__label">Звіти у Facebook</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com/bf__shocker/" target="_blank" rel="noopener noreferrer" class="reports__link">
+                                <i class="reports__icon fa-brands fa-instagram" aria-hidden="true"></i>
+                                <span class="reports__label">Новини в Instagram</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="section faq">
+            <div class="container faq__container">
+                <h2 class="faq__title">Часті питання</h2>
+                <div class="faq__list">
+                    <details class="faq__item">
+                        <summary class="faq__question">Хто може звернутися по допомогу?</summary>
+                        <div class="faq__answer">
+                            <p>Ветерани та учасники бойових дій, військовослужбовці, члени їхніх родин, а також цивільні, які отримали поранення будь-якої складності.</p>
+                        </div>
+                    </details>
+                    <details class="faq__item">
+                        <summary class="faq__question">Яку допомогу можна отримати?</summary>
+                        <div class="faq__answer">
+                            <p>Засоби реабілітації, адаптацію житла, психологічну та юридичну підтримку, супровід на ВЛК і МСЕК, гуманітарну допомогу. Повний перелік — у розділі <a href="#directions" class="faq__link">«Чим ми допомагаємо»</a>.</p>
+                        </div>
+                    </details>
+                    <details class="faq__item">
+                        <summary class="faq__question">Як отримати консультацію щодо ВЛК чи статусу УБД?</summary>
+                        <div class="faq__answer">
+                            <p>Залиште <a href="#help-form" class="faq__link">заявку</a> з напрямом «Юридична допомога та ВЛК» або зателефонуйте нам: <a href="tel:+380954945091" class="faq__link">+380 95 494 50 91</a>.</p>
+                        </div>
+                    </details>
+                    <details class="faq__item">
+                        <summary class="faq__question">Як перевірити, що фонд справжній?</summary>
+                        <div class="faq__answer">
+                            <p>Благодійна організація «Благодійний фонд «ШОКЕР» зареєстрована офіційно, коди ЄДРПОУ — 44882512 та 45447968. Їх можна перевірити в Єдиному державному реєстрі.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contacts" class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <div class="logo">
+                        <span class="logo__mark" aria-hidden="true">⚡</span>
+                        <span class="logo__text">
+                            <span class="logo__name">ШОКЕР</span>
+                            <span class="logo__caption">благодійний фонд</span>
+                        </span>
+                    </div>
+                    <p class="footer__about">Благодійна організація «Благодійний фонд «ШОКЕР». Системна підтримка ветеранів, розбудова безбар'єрного простору та допомога Силам Оборони України.</p>
+                </div>
+
+                <nav class="footer__column" aria-label="Розділи сайту">
+                    <h2 class="footer__heading">Розділи</h2>
+                    <ul class="footer__list">
+                        <li><a href="#directions" class="footer__link">Чим ми допомагаємо</a></li>
+                        <li><a href="#help" class="footer__link">Як отримати допомогу</a></li>
+                        <li><a href="#donate" class="footer__link">Підтримати фонд</a></li>
+                        <li><a href="#reports" class="footer__link">Звітність</a></li>
+                        <li><a href="#faq" class="footer__link">Часті питання</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer__column">
+                    <h2 class="footer__heading">Контакти</h2>
+                    <ul class="footer__list">
+                        <li class="footer__contact">
+                            <i class="footer__icon fa-solid fa-phone" aria-hidden="true"></i>
+                            <a href="tel:+380954945091" class="footer__link">+380 95 494 50 91</a>
+                        </li>
+                        <li class="footer__contact">
+                            <i class="footer__icon fa-solid fa-envelope" aria-hidden="true"></i>
+                            <a href="mailto:bfshoker@gmail.com" class="footer__link">bfshoker@gmail.com</a>
+                        </li>
+                        <li class="footer__contact">
+                            <i class="footer__icon fa-solid fa-location-dot" aria-hidden="true"></i>
+                            <span>м. Київ, Деснянський р-н</span>
+                        </li>
+                    </ul>
+                    <ul class="footer__socials">
+                        <li>
+                            <a href="https://www.facebook.com/share/g/1cob9TpbJ5/" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="Facebook">
+                                <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com/bf__shocker/" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="Instagram">
+                                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>© 2026 БО «БФ «ШОКЕР». Всі права захищено.</p>
+                <p>Розроблено для підтримки захисників України</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile action bar -->
+    <div class="mobile-bar" data-mobile-bar>
+        <a href="tel:+380954945091" class="mobile-bar__action mobile-bar__action--call">
+            <i class="fa-solid fa-phone" aria-hidden="true"></i>Подзвонити
+        </a>
+        <a href="#donate" class="mobile-bar__action mobile-bar__action--donate">
+            <i class="fa-solid fa-heart" aria-hidden="true"></i>Підтримати
+        </a>
+    </div>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+/* ==========================================================================
+   Block: faq — акордеон на <details>
+   ========================================================================== */
+
+.faq__container {
+    max-width: 920px;
+}
+
+.faq__title {
+    margin-bottom: clamp(24px, 4vw, 40px);
+    color: var(--color-heading);
+    font-family: var(--font-display);
+    font-size: var(--fs-h2);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+}
+
+.faq__list {
+    border-top: 1px solid var(--color-line);
+}
+
+.faq__item {
+    border-bottom: 1px solid var(--color-line);
+}
+
+.faq__question {
+    position: relative;
+    display: block;
+    padding: 20px 56px 20px 0;
+    color: var(--color-heading);
+    font-size: var(--fs-lead);
+    font-weight: 700;
+    line-height: 1.4;
+    list-style: none;
+    cursor: pointer;
+    transition: color var(--transition-fast);
+}
+
+.faq__question::-webkit-details-marker {
+    display: none;
+}
+
+.faq__question::after {
+    content: "+";
+    position: absolute;
+    top: 50%;
+    right: 0;
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--color-line-strong);
+    border-radius: var(--radius-full);
+    color: var(--color-accent-light);
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1;
+    transform: translateY(-50%);
+    transition: transform 200ms ease, background-color var(--transition-fast);
+}
+
+.faq__question:hover {
+    color: var(--color-accent-light);
+}
+
+.faq__item[open] .faq__question::after {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    color: var(--color-on-accent);
+    transform: translateY(-50%) rotate(45deg);
+}
+
+.faq__answer {
+    max-width: 68ch;
+    padding-bottom: 22px;
+    color: var(--color-text-soft);
+}
+
+.faq__link {
+    color: var(--color-accent-light);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+}
+
+.faq__link:hover {
+    color: var(--color-heading);
+}

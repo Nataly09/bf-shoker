@@ -1,0 +1,149 @@
+/* ==========================================================================
+   Block: help-form
+   Modifiers (елемента): help-form__field--invalid, help-form__control--select, --textarea
+   ========================================================================== */
+
+.help-form {
+    padding: clamp(20px, 4vw, 40px);
+    border: 1px solid var(--color-line-strong);
+    border-radius: var(--radius-xl);
+    background-color: rgb(30 41 59 / 0.55);
+}
+
+.help-form__title {
+    margin-bottom: 24px;
+    color: var(--color-heading);
+    font-family: var(--font-display);
+    font-size: var(--fs-h3);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.help-form__form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.help-form__row {
+    display: grid;
+    gap: 18px;
+}
+
+.help-form__field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.help-form__label {
+    color: var(--color-text);
+    font-size: var(--fs-sm);
+    font-weight: 600;
+}
+
+.help-form__control {
+    width: 100%;
+    min-height: 52px;
+    padding: 13px 16px;
+    border: 1px solid var(--color-line-strong);
+    border-radius: var(--radius-md);
+    background-color: var(--color-bg);
+    color: var(--color-heading);
+    /* 16px+ — щоб iOS не збільшував сторінку при фокусі */
+    font-size: 1rem;
+    transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.help-form__control::placeholder {
+    color: var(--color-faint);
+}
+
+.help-form__control:hover {
+    border-color: var(--color-muted);
+}
+
+.help-form__control:focus {
+    outline: none;
+    border-color: var(--color-accent-light);
+    box-shadow: 0 0 0 3px rgb(245 158 11 / 0.2);
+}
+
+.help-form__control--select {
+    padding-right: 44px;
+    -webkit-appearance: none;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='none' stroke='%23fbbf24' stroke-width='1.6' d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    cursor: pointer;
+}
+
+.help-form__control--textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.help-form__error {
+    display: none;
+    color: var(--color-error);
+    font-size: var(--fs-xs);
+    font-weight: 600;
+}
+
+.help-form__field--invalid .help-form__control {
+    border-color: var(--color-error);
+}
+
+.help-form__field--invalid .help-form__error {
+    display: block;
+}
+
+.help-form__submit {
+    margin-top: 6px;
+    min-height: 56px;
+}
+
+.help-form__submit:disabled {
+    cursor: progress;
+    opacity: 0.7;
+}
+
+/* Поле-пастка для спам-ботів */
+.help-form__honey {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.help-form__status {
+    padding: 14px 16px;
+    border: 1px solid rgb(74 222 128 / 0.35);
+    border-radius: var(--radius-md);
+    background-color: rgb(74 222 128 / 0.08);
+    color: var(--color-success);
+    font-size: var(--fs-sm);
+    font-weight: 600;
+}
+
+.help-form__status--error {
+    border-color: rgb(248 113 113 / 0.4);
+    background-color: rgb(248 113 113 / 0.08);
+    color: var(--color-error);
+}
+
+.help-form__status-link {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    white-space: nowrap;
+}
+
+@media (min-width: 560px) {
+    .help-form__row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

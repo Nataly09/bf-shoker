@@ -1,0 +1,51 @@
+/* ==========================================================================
+   Block: mobile-bar — нижня панель «Подзвонити / Підтримати» (до 1024px)
+   Modifiers: --visible (виставляє JS після першого екрана)
+   ========================================================================== */
+
+.mobile-bar {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 40;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding: 10px var(--container-padding) calc(10px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--color-line);
+    background-color: rgb(15 23 42 / 0.94);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    transform: translateY(110%);
+    transition: transform 250ms ease;
+}
+
+.mobile-bar--visible {
+    transform: translateY(0);
+}
+
+.mobile-bar__action {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 48px;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+}
+
+.mobile-bar__action--call {
+    border: 1px solid var(--color-line-strong);
+    background-color: var(--color-surface);
+    color: var(--color-heading);
+}
+
+.mobile-bar__action--donate {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+@media (min-width: 1024px) {
+    .mobile-bar {
+        display: none;
+    }
+}

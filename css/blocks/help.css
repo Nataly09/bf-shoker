@@ -1,0 +1,40 @@
+/* ==========================================================================
+   Block: help — як отримати допомогу
+   ========================================================================== */
+
+.help__grid {
+    display: grid;
+    gap: clamp(40px, 6vw, 72px);
+    align-items: start;
+}
+
+.help__info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 36px;
+    min-width: 0;
+}
+
+.help__call {
+    white-space: normal;
+}
+
+.help__form {
+    min-width: 0;
+}
+
+.help__agencies {
+    margin-top: clamp(56px, 8vw, 96px);
+}
+
+@media (min-width: 1024px) {
+    .help__grid {
+        grid-template-columns: 5fr 6fr;
+    }
+
+    .help__form {
+        position: sticky;
+        top: calc(var(--header-height) + 24px);
+    }
+}

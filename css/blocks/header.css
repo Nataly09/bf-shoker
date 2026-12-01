@@ -1,0 +1,103 @@
+/* ==========================================================================
+   Block: header
+   Modifiers: --scrolled, --menu-open (виставляє JS)
+   ========================================================================== */
+
+.header {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 50;
+    border-bottom: 1px solid transparent;
+    transition: background-color 200ms ease, border-color 200ms ease;
+}
+
+.header--scrolled,
+.header--menu-open {
+    border-bottom-color: var(--color-line);
+    background-color: rgb(15 23 42 / 0.92);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+}
+
+.header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    height: var(--header-height);
+}
+
+.header__nav {
+    display: none;
+}
+
+.header__actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.header__phone {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--color-line-strong);
+    border-radius: var(--radius-md);
+    color: var(--color-heading);
+    font-weight: 700;
+    font-size: var(--fs-sm);
+    transition: border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.header__phone:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent-light);
+}
+
+.header__phone-icon {
+    color: var(--color-accent-light);
+}
+
+.header__phone-number {
+    display: none;
+    white-space: nowrap;
+}
+
+.header__donate {
+    display: none;
+    min-height: 44px;
+    padding: 10px 18px;
+    font-size: var(--fs-sm);
+}
+
+@media (min-width: 480px) {
+    .header__donate {
+        display: inline-flex;
+    }
+}
+
+@media (min-width: 1024px) {
+    .header__nav {
+        display: block;
+    }
+
+    .header__actions {
+        gap: 12px;
+    }
+}
+
+@media (min-width: 1280px) {
+    .header__phone {
+        width: auto;
+        padding: 0 4px;
+        border-color: transparent;
+    }
+
+    .header__phone-number {
+        display: inline;
+    }
+}

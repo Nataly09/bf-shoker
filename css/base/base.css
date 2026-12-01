@@ -1,0 +1,63 @@
+/* ==========================================================================
+   Base / page
+   ========================================================================== */
+
+html {
+    scroll-behavior: smooth;
+    /* якорі не ховаються під фіксованою шапкою */
+    scroll-padding-top: calc(var(--header-height) + 16px);
+}
+
+.page {
+    min-height: 100vh;
+    font-family: var(--font-body);
+    font-size: var(--fs-base);
+    line-height: 1.6;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+}
+
+.page ::selection {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+.page :focus-visible {
+    outline: 2px solid var(--color-accent-light);
+    outline-offset: 3px;
+}
+
+/* Посилання «Перейти до змісту» для клавіатури та скрінрідерів */
+.page__skip {
+    position: absolute;
+    top: -100px;
+    left: 16px;
+    z-index: 100;
+    padding: 12px 20px;
+    border-radius: var(--radius-md);
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    font-weight: 700;
+}
+
+.page__skip:focus {
+    top: 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-delay: 0s !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

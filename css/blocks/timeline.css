@@ -1,0 +1,103 @@
+/* ==========================================================================
+   Block: timeline — шлях засновника
+   Мобільний: вертикальна лінія. Десктоп: горизонтальна.
+   Modifiers (елемента): timeline__step--critical, timeline__step--current
+   ========================================================================== */
+
+.timeline {
+    display: grid;
+}
+
+.timeline__step {
+    position: relative;
+    padding-left: 60px;
+    padding-bottom: 32px;
+}
+
+/* сполучна лінія між кроками */
+.timeline__step::before {
+    content: "";
+    position: absolute;
+    top: 44px;
+    bottom: 4px;
+    left: 21px;
+    width: 2px;
+    background-color: var(--color-line-strong);
+}
+
+.timeline__step:last-child {
+    padding-bottom: 0;
+}
+
+.timeline__step:last-child::before {
+    display: none;
+}
+
+.timeline__marker {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 2px solid var(--color-line-strong);
+    border-radius: var(--radius-full);
+    background-color: var(--color-bg);
+    color: var(--color-text-soft);
+    font-family: var(--font-display);
+    font-weight: 600;
+}
+
+.timeline__title {
+    padding-top: 8px;
+    margin-bottom: 8px;
+    color: var(--color-heading);
+    font-family: var(--font-display);
+    font-size: 1.0625rem;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.timeline__text {
+    max-width: 52ch;
+    color: var(--color-muted);
+    font-size: var(--fs-sm);
+}
+
+.timeline__step--critical .timeline__marker {
+    border-color: var(--color-accent);
+    color: var(--color-accent-light);
+}
+
+.timeline__step--current .timeline__marker {
+    border-color: var(--color-accent);
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+@media (min-width: 1024px) {
+    .timeline {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        column-gap: 32px;
+    }
+
+    .timeline__step {
+        padding-left: 0;
+        padding-top: 68px;
+        padding-bottom: 0;
+    }
+
+    .timeline__step::before {
+        top: 21px;
+        bottom: auto;
+        left: 52px;
+        right: -24px;
+        width: auto;
+        height: 2px;
+    }
+
+    .timeline__title {
+        padding-top: 0;
+    }
+}

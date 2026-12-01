@@ -1,0 +1,44 @@
+/* ==========================================================================
+   Block: steps — 3 кроки звернення
+   ========================================================================== */
+
+.steps {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.steps__item {
+    display: flex;
+    gap: 16px;
+}
+
+.steps__number {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-full);
+    background-color: var(--color-accent-soft);
+    color: var(--color-accent-light);
+    font-family: var(--font-display);
+    font-weight: 600;
+}
+
+.steps__body {
+    padding-top: 6px;
+}
+
+.steps__title {
+    color: var(--color-heading);
+    font-size: 1.125rem;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.steps__text {
+    margin-top: 2px;
+    color: var(--color-muted);
+    font-size: var(--fs-sm);
+}

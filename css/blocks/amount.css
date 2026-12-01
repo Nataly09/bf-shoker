@@ -1,0 +1,147 @@
+/* ==========================================================================
+   Block: amount — швидкий донат із вибором суми
+   ========================================================================== */
+
+.amount {
+    padding: clamp(20px, 4vw, 36px);
+    border: 1px solid rgb(245 158 11 / 0.4);
+    border-radius: var(--radius-xl);
+    background-image: linear-gradient(160deg, rgb(245 158 11 / 0.18), rgb(245 158 11 / 0.03) 60%);
+}
+
+.amount__title {
+    margin-bottom: 20px;
+    color: var(--color-heading);
+    font-family: var(--font-display);
+    font-size: var(--fs-h3);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.amount__legend {
+    margin-bottom: 12px;
+    color: var(--color-text);
+    font-size: var(--fs-sm);
+    font-weight: 600;
+}
+
+.amount__options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.amount__option {
+    position: relative;
+    display: block;
+}
+
+.amount__radio {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.amount__chip {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 52px;
+    border: 1px solid var(--color-line-strong);
+    border-radius: var(--radius-md);
+    background-color: rgb(15 23 42 / 0.6);
+    color: var(--color-heading);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 600;
+    pointer-events: none;
+    transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.amount__option:hover .amount__chip {
+    border-color: var(--color-accent);
+}
+
+.amount__radio:checked + .amount__chip {
+    border-color: var(--color-accent);
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+.amount__radio:focus-visible + .amount__chip {
+    outline: 2px solid var(--color-accent-light);
+    outline-offset: 3px;
+}
+
+.amount__custom {
+    position: relative;
+    display: block;
+    margin-top: 10px;
+}
+
+.amount__custom-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.amount__input {
+    width: 100%;
+    min-height: 52px;
+    padding: 12px 44px 12px 16px;
+    border: 1px solid var(--color-line-strong);
+    border-radius: var(--radius-md);
+    background-color: rgb(15 23 42 / 0.6);
+    color: var(--color-heading);
+    font-size: 1rem;
+    -moz-appearance: textfield;
+    appearance: textfield;
+    transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.amount__input::-webkit-outer-spin-button,
+.amount__input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.amount__input::placeholder {
+    color: var(--color-faint);
+}
+
+.amount__input:focus {
+    outline: none;
+    border-color: var(--color-accent-light);
+    box-shadow: 0 0 0 3px rgb(245 158 11 / 0.2);
+}
+
+.amount__currency {
+    position: absolute;
+    top: 50%;
+    right: 16px;
+    color: var(--color-muted);
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.amount__submit {
+    margin-top: 20px;
+}
+
+.amount__note {
+    margin-top: 12px;
+    color: var(--color-muted);
+    font-size: var(--fs-xs);
+    text-align: center;
+}
+
+@media (min-width: 400px) {
+    .amount__options {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}

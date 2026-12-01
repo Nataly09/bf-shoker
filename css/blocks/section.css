@@ -1,0 +1,17 @@
+/* ==========================================================================
+   Block: section
+   Modifiers: --raised
+   ========================================================================== */
+
+.section {
+    padding-block: var(--section-padding);
+}
+
+.section--raised {
+    border-block: 1px solid var(--color-line);
+    background-color: var(--color-bg-raised);
+}
+
+.section__head {
+    margin-bottom: clamp(32px, 5vw, 56px);
+}
